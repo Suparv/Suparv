@@ -1,4 +1,7 @@
-<img src="./header-game.svg" width="100%" alt="Pixel game: Suparv and three small robots run through a night city, squash bugs, blast a merge conflict and pick up coffee.">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg">
+  <img src="./header-light.svg" width="100%" alt="Pixel game: Suparv and three small robots run along a contribution graph, squash bugs, blast a merge conflict and pick up coffee.">
+</picture>
 
 ### Player 1: Suparv
 
